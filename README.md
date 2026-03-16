@@ -2,6 +2,10 @@
 
 A production-style operational dashboard for a Trust \& Safety function at an expert marketplace platform. Built with SQL (MySQL), Python (Streamlit + Plotly) to demonstrate the ability to independently query data, build live dashboards, and investigate anomalies without waiting on a data team.
 
+## Dashboard Preview
+
+[View the full interactive dashboard preview (PDF)](T_S_Operations_Dashboard_Interactive_Dashboard.pdf)
+
 ## What This Is
 
 This project simulates the operational metrics a Trust \& Safety Manager would monitor daily at an AI data labeling platform, where expert data labelers are vetted, activated, monitored, and held accountable for platform integrity.
