@@ -4,7 +4,7 @@ A production-style operational dashboard for a Trust \& Safety function at an ex
 
 ## Dashboard Preview
 
-[View the full interactive dashboard preview (PDF)](T_S_Operations_Dashboard_Interactive_Dashboard.pdf)
+[View the full interactive dashboard preview (PDF)](T%26S%20Operations%20Dashboard%20Interactive%20Dashboard.pdf)
 
 ## What This Is
 
